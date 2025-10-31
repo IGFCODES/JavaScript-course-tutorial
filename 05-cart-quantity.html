@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart Quantity</title>
+</head>
+<body>
+  <button onclick="
+    console.log(`Cart Quantity: ${cartQuantity}`);
+    ">Show Quantity</button>
+  <button onclick="
+  // cartQuantity = cartQuantity + 1;
+  // cartQuantity += 1;
+  cartQuantity ++;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">Add to Cart</button>
+  <button onclick="
+  //cartQuantity = cartQuantity + 2;
+  cartQuantity += 2
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">+2</button>
+  <button onclick="
+  //cartQuantity = cartQuantity +3;
+  cartQuantity += 3;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">+3</button>
+  <!-- Ex 5h., 5i., 5j., & 5k. -->
+  <button onclick="
+  cartQuantity += 4;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">+4</button>
+  <button onclick="
+  cartQuantity +=5;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">+5</button>
+  <button onclick="
+  //cartQuantity -=1;
+  cartQuantity --
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">-1</button>
+  <button onclick="
+  cartQuantity -=2;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">-2</button>
+  <button onclick="
+  cartQuantity -=3;
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">-3</button>
+  <button onclick="
+  cartQuantity = 0;
+  console.log('Cart Was Reset');
+  console.log(`cartQuantity: ${cartQuantity}`);
+  ">Reset cart</button>
+  <script>
+    let cartQuantity = 0;
+    // Ex 5a. & 5b.
+    let name = 'Igoche Friday Igoche';
+    console.log(`My Name is: ${name}`);
+    // Ex 5c.
+    let cost = ((1*5)+(2*3)+(1*9));
+    // Ex 5d.
+    console.log(`Cost of food: $${cost}`);
+    // Ex 5e.
+    let tax = cost * 0.1;
+    console.log(`Tax (10%): $${tax}`)
+    let totalCost = cost + tax;
+    console.log(`Total Cost: $${totalCost}`);
+  </script>
+</body>
+</html>

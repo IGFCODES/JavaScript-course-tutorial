@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML CSS Review</title>
+  <style>
+    * {
+      background-color: black;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: bold;
+      box-sizing: border-box;
+    }
+    /* This is a comment*/
+    .red-button {
+      background-color: red;
+      color: white;
+      border: none;
+    }
+
+    .yellow-button {
+      background-color: yellow;
+      color: black;
+    }
+
+    .Addtocart-yellow 
+    {
+      background-color: yellow;
+      color: black;
+    }
+
+    .Buynow-orange {
+      background-color: rgb(255, 111, 0);
+      /* color: black; */
+    }
+
+    button 
+    {
+      padding: 5px;
+    }
+
+    .button-container {
+      background-color: white;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .buttons2 {
+      display: flex;
+    }
+
+    .Ex4i-container {
+      background-color: white;
+      color: black;
+      box-sizing: border-box;
+      height: auto;
+      width: 200px;
+      padding: 10px;
+      font-size: 18px;
+    }
+
+    .Ex4i-buttons {
+      background-color: white;
+    }
+
+    p {
+      background-color: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+ <!-- This is a comment --> 
+  <div class="button-container">
+    <button 
+  tittle="Tooltip" class="red-button" onclick="
+    alert('Good Job!');">
+    Hello
+  </button>
+  </div>
+
+  <p>
+    Paragraph of <button class="yellow-button">Hello</button> text
+  </p>
+
+  <!-- Solutions to Lesson 4 Excercises -->
+                  <!-- 4a. -->
+  <div class="button-container">
+    <button>Click</button>
+    </div>
+  <br>
+                  <!-- 4b. -->
+  <div class="buttons2">
+    <div class="button-container">
+    <button>Igoche</button>
+  </div>
+  <div class="button-container">
+    <button>Beans</button>
+  </div>
+  </div>
+                  <!-- 4c. -->
+  <p>Hello, World!</p>
+                  <!-- 4d. -->
+  <p>
+    Hello, World!
+    <br><br>
+    I've been coding all through today
+  </p>
+                  <!-- 4e. -->
+  <div class="buttons2">
+    <div class="button-container">
+    <button class="Addtocart-yellow">
+      Add to cart
+    </button>
+  </div>
+  <div class="button-container">
+    <button class="Buynow-orange">Buy now</button>
+  </div>
+  </div>
+
+                  <!-- 4i. & 4j. -->
+  <div class="Ex4i-container">
+    <p>
+      Adults Plain T-shirt
+    </p>
+    <p>
+      Price: $7.99
+    </p>
+    <div class="Ex4i-buttons">
+      <button class="Addtocart-yellow" 
+      onclick="alert('Added')">
+        Add to cart
+      </button>
+      <button class="Buynow-orange" 
+      onclick="console.log('Loading'); alert('Purchased');">
+        Buy now
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // This is a single-line comment.
+    //alert('Hello');
+    /*This is a 
+    multi-line 
+    comment
+    */
+   console.log(2+2);
+   console.log('some' + 'text');
+   alert('Welcome')
+  </script>
+</body>
+</html>
